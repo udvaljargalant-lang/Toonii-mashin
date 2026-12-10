@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            textBox1 = new TextBox();
             button1 = new Button();
             button2 = new Button();
             button3 = new Button();
@@ -47,16 +46,8 @@
             button16 = new Button();
             button17 = new Button();
             button18 = new Button();
+            textBox1 = new TextBox();
             SuspendLayout();
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(20, 20);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(581, 27);
-            textBox1.TabIndex = 0;
-            textBox1.Text = "0";
-            textBox1.TextChanged += textBox1_TextChanged;
             // 
             // button1
             // 
@@ -211,6 +202,7 @@
             button17.TabIndex = 17;
             button17.Text = "clear";
             button17.UseVisualStyleBackColor = true;
+            button17.Click += button17_Click;
             // 
             // button18
             // 
@@ -221,11 +213,20 @@
             button18.Text = "=";
             button18.UseVisualStyleBackColor = true;
             // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(20, 12);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(570, 27);
+            textBox1.TabIndex = 19;
+            textBox1.TextChanged += textBox2_TextChanged;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(629, 450);
+            Controls.Add(textBox1);
             Controls.Add(button18);
             Controls.Add(button17);
             Controls.Add(button16);
@@ -244,7 +245,6 @@
             Controls.Add(button3);
             Controls.Add(button2);
             Controls.Add(button1);
-            Controls.Add(textBox1);
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
@@ -252,8 +252,6 @@
         }
 
         #endregion
-
-        private TextBox textBox1;
         private Button button1;
         private Button button2;
         private Button button3;
@@ -272,5 +270,7 @@
         private Button button16;
         private Button button17;
         private Button button18;
+        private TextBox textBox2;
+        private TextBox textBox1;
     }
 }
